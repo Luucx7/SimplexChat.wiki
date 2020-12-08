@@ -49,3 +49,5 @@ Enables or disables an actionbar message sent to the sender, with the amount of 
 On the local channel setting, you can enable or disable it.
 If disabled, the plugin will NOT handle the vanilla minecraft chat, it will NOT be disabled.
 This is useful if you only need extra channels and have some plugin that already handles chat (e.g. minigames)
+
+**values:** true or false
